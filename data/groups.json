@@ -1,5 +1,24 @@
 [
   {
+    "id": "go-microservices-distributed-architecture-hub-reddit-10",
+    "title": "r/distributedsystems Consensus",
+    "platform": "Reddit",
+    "category": "Distributed Systems",
+    "memberCount": "32,000+ members",
+    "description": "Raft consensus, Paxos, distributed lock managers, eventual consistency, and network partition resilience.",
+    "joinUrl": "https://www.reddit.com/r/distributedsystems/",
+    "tags": [
+      "distributed",
+      "consensus",
+      "raft",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-11-29"
+  },
+  {
     "id": "go-microservices-distributed-architecture-hub-reddit-9",
     "title": "r/backend Systems Engineering",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-11-26"
   },
   {
@@ -681,24 +700,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "go-microservices-distributed-architecture-hub-reddit-10",
-    "title": "r/distributedsystems Consensus",
-    "platform": "Reddit",
-    "category": "Distributed Systems",
-    "memberCount": "32,000+ members",
-    "description": "Raft consensus, Paxos, distributed lock managers, eventual consistency, and network partition resilience.",
-    "joinUrl": "https://www.reddit.com/r/distributedsystems/",
-    "tags": [
-      "distributed",
-      "consensus",
-      "raft",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "go-microservices-distributed-architecture-hub-reddit-11",

@@ -1,5 +1,24 @@
 [
   {
+    "id": "go-microservices-distributed-architecture-hub-reddit-11",
+    "title": "r/sysadmin Enterprise Infrastructure",
+    "platform": "Reddit",
+    "category": "Systems Administration",
+    "memberCount": "890,000+ members",
+    "description": "Linux kernel tuning, network routing, DNS failovers, and enterprise server monitoring.",
+    "joinUrl": "https://www.reddit.com/r/sysadmin/",
+    "tags": [
+      "linux",
+      "sysadmin",
+      "infrastructure",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-11-30"
+  },
+  {
     "id": "go-microservices-distributed-architecture-hub-reddit-10",
     "title": "r/distributedsystems Consensus",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-11-29"
   },
   {
@@ -700,24 +719,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "go-microservices-distributed-architecture-hub-reddit-11",
-    "title": "r/sysadmin Enterprise Infrastructure",
-    "platform": "Reddit",
-    "category": "Systems Administration",
-    "memberCount": "890,000+ members",
-    "description": "Linux kernel tuning, network routing, DNS failovers, and enterprise server monitoring.",
-    "joinUrl": "https://www.reddit.com/r/sysadmin/",
-    "tags": [
-      "linux",
-      "sysadmin",
-      "infrastructure",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "go-microservices-distributed-architecture-hub-reddit-12",

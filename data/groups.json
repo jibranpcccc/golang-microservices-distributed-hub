@@ -1,5 +1,23 @@
 [
   {
+    "id": "go-microservices-distributed-architecture-hub-reddit-13",
+    "title": "r/programming Software Crafts",
+    "platform": "Reddit",
+    "category": "General Programming",
+    "memberCount": "6,100,000+ members",
+    "description": "Industry news, compiler optimizations, language benchmarking, and clean code principles.",
+    "joinUrl": "https://www.reddit.com/r/programming/",
+    "tags": [
+      "programming",
+      "code",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-06"
+  },
+  {
     "id": "go-microservices-distributed-architecture-hub-reddit-12",
     "title": "r/linux Kernel & Server OS",
     "platform": "Reddit",
@@ -15,7 +33,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-02"
   },
   {
@@ -738,23 +756,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "go-microservices-distributed-architecture-hub-reddit-13",
-    "title": "r/programming Software Crafts",
-    "platform": "Reddit",
-    "category": "General Programming",
-    "memberCount": "6,100,000+ members",
-    "description": "Industry news, compiler optimizations, language benchmarking, and clean code principles.",
-    "joinUrl": "https://www.reddit.com/r/programming/",
-    "tags": [
-      "programming",
-      "code",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "go-microservices-distributed-architecture-hub-reddit-14",

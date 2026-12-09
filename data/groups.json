@@ -1,5 +1,23 @@
 [
   {
+    "id": "go-microservices-distributed-architecture-hub-discord-17",
+    "title": "Go Programming Discord",
+    "platform": "Discord",
+    "category": "Language Discussions",
+    "memberCount": "41,000+ members",
+    "description": "Code review, profiling with pprof, benchmark optimization, and stdlib deep dives.",
+    "joinUrl": "https://discord.gg/golang",
+    "tags": [
+      "golang",
+      "backend",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-09"
+  },
+  {
     "id": "go-microservices-distributed-architecture-hub-reddit-15",
     "title": "r/aws Cloud Architecture",
     "platform": "Reddit",
@@ -15,7 +33,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-08"
   },
   {
@@ -794,23 +812,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "go-microservices-distributed-architecture-hub-discord-17",
-    "title": "Go Programming Discord",
-    "platform": "Discord",
-    "category": "Language Discussions",
-    "memberCount": "41,000+ members",
-    "description": "Code review, profiling with pprof, benchmark optimization, and stdlib deep dives.",
-    "joinUrl": "https://discord.gg/golang",
-    "tags": [
-      "golang",
-      "backend",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "go-microservices-distributed-architecture-hub-discord-18",

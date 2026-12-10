@@ -1,5 +1,23 @@
 [
   {
+    "id": "go-microservices-distributed-architecture-hub-discord-18",
+    "title": "Devcord Software Collective",
+    "platform": "Discord",
+    "category": "Multi-Language Dev",
+    "memberCount": "62,000+ members",
+    "description": "Collaborative developer Discord covering backend architectures, SQL vs NoSQL, and API standards.",
+    "joinUrl": "https://discord.gg/devcord",
+    "tags": [
+      "devcord",
+      "software",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-10"
+  },
+  {
     "id": "go-microservices-distributed-architecture-hub-discord-17",
     "title": "Go Programming Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-09"
   },
   {
@@ -812,40 +830,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "go-microservices-distributed-architecture-hub-discord-18",
-    "title": "Devcord Software Collective",
-    "platform": "Discord",
-    "category": "Multi-Language Dev",
-    "memberCount": "62,000+ members",
-    "description": "Collaborative developer Discord covering backend architectures, SQL vs NoSQL, and API standards.",
-    "joinUrl": "https://discord.gg/devcord",
-    "tags": [
-      "devcord",
-      "software",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
-  },
-  {
-    "id": "go-microservices-distributed-architecture-hub-discord-19",
-    "title": "DevOps Engineers Discord",
-    "platform": "Discord",
-    "category": "Infrastructure & SRE",
-    "memberCount": "78,000+ members",
-    "description": "Dedicated channels for Terraform, Kubernetes manifest automation, and automated GitOps deployments.",
-    "joinUrl": "https://discord.gg/devcord",
-    "tags": [
-      "devops",
-      "sre",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "go-microservices-distributed-architecture-hub-discord-20",

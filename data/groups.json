@@ -1,5 +1,23 @@
 [
   {
+    "id": "go-microservices-distributed-architecture-hub-discord-20",
+    "title": "The Programmer's Hangout Discord",
+    "platform": "Discord",
+    "category": "Algorithms & Systems",
+    "memberCount": "190,000+ members",
+    "description": "Massive developer community offering technical debugging help, resume advice, and system design interviews.",
+    "joinUrl": "https://discord.gg/programming",
+    "tags": [
+      "programming",
+      "systems",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-18"
+  },
+  {
     "id": "golang-microservices-distributed-hub-discord-20261214-1",
     "title": "DevOps Engineers Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-14"
   },
   {
@@ -848,23 +866,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "go-microservices-distributed-architecture-hub-discord-20",
-    "title": "The Programmer's Hangout Discord",
-    "platform": "Discord",
-    "category": "Algorithms & Systems",
-    "memberCount": "190,000+ members",
-    "description": "Massive developer community offering technical debugging help, resume advice, and system design interviews.",
-    "joinUrl": "https://discord.gg/programming",
-    "tags": [
-      "programming",
-      "systems",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "go-microservices-distributed-architecture-hub-discord-22",

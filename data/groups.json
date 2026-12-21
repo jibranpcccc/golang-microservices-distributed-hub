@@ -1,5 +1,23 @@
 [
   {
+    "id": "go-microservices-distributed-architecture-hub-discord-22",
+    "title": "Cloud Native Computing Discord",
+    "platform": "Discord",
+    "category": "CNCF Open Source",
+    "memberCount": "54,000+ members",
+    "description": "Official open-source community for CNCF projects including Kubernetes, Envoy, and Helm.",
+    "joinUrl": "https://discord.gg/cncf",
+    "tags": [
+      "cncf",
+      "cloudnative",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-21"
+  },
+  {
     "id": "go-microservices-distributed-architecture-hub-discord-20",
     "title": "The Programmer's Hangout Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-18"
   },
   {
@@ -866,23 +884,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "go-microservices-distributed-architecture-hub-discord-22",
-    "title": "Cloud Native Computing Discord",
-    "platform": "Discord",
-    "category": "CNCF Open Source",
-    "memberCount": "54,000+ members",
-    "description": "Official open-source community for CNCF projects including Kubernetes, Envoy, and Helm.",
-    "joinUrl": "https://discord.gg/cncf",
-    "tags": [
-      "cncf",
-      "cloudnative",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "go-microservices-distributed-architecture-hub-telegram-23",

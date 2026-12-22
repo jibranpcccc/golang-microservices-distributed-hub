@@ -1,5 +1,23 @@
 [
   {
+    "id": "go-microservices-distributed-architecture-hub-telegram-23",
+    "title": "Go Developers Telegram",
+    "platform": "Telegram",
+    "category": "Go Ecosystem",
+    "memberCount": "48,000+ members",
+    "description": "Daily Go news, open-source library releases, job postings, and release candidate testing notes.",
+    "joinUrl": "https://t.me/golang",
+    "tags": [
+      "golang",
+      "news",
+      "telegram"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-22"
+  },
+  {
     "id": "go-microservices-distributed-architecture-hub-discord-22",
     "title": "Cloud Native Computing Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-21"
   },
   {
@@ -884,23 +902,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "go-microservices-distributed-architecture-hub-telegram-23",
-    "title": "Go Developers Telegram",
-    "platform": "Telegram",
-    "category": "Go Ecosystem",
-    "memberCount": "48,000+ members",
-    "description": "Daily Go news, open-source library releases, job postings, and release candidate testing notes.",
-    "joinUrl": "https://t.me/golang",
-    "tags": [
-      "golang",
-      "news",
-      "telegram"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "go-microservices-distributed-architecture-hub-telegram-24",

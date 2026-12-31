@@ -1,5 +1,23 @@
 [
   {
+    "id": "go-microservices-distributed-architecture-hub-forum-27",
+    "title": "Go Forum Bridge",
+    "platform": "Forum",
+    "category": "Go Discussions",
+    "memberCount": "72,000+ members",
+    "description": "The premier independent discussion forum for Go programmers seeking architectural guidance.",
+    "joinUrl": "https://forum.golangbridge.org",
+    "tags": [
+      "golang",
+      "forum",
+      "community"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-31"
+  },
+  {
     "id": "go-microservices-distributed-architecture-hub-telegram-26",
     "title": "DevOps Weekly Broadcast",
     "platform": "Telegram",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-29"
   },
   {
@@ -956,23 +974,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "go-microservices-distributed-architecture-hub-forum-27",
-    "title": "Go Forum Bridge",
-    "platform": "Forum",
-    "category": "Go Discussions",
-    "memberCount": "72,000+ members",
-    "description": "The premier independent discussion forum for Go programmers seeking architectural guidance.",
-    "joinUrl": "https://forum.golangbridge.org",
-    "tags": [
-      "golang",
-      "forum",
-      "community"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "go-microservices-distributed-architecture-hub-forum-28",

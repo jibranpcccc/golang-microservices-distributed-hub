@@ -1,5 +1,23 @@
 [
   {
+    "id": "go-microservices-distributed-architecture-hub-forum-28",
+    "title": "Kubernetes Discuss Forum",
+    "platform": "Forum",
+    "category": "Cloud Native Forum",
+    "memberCount": "130,000+ members",
+    "description": "Official community discussion board for Kubernetes cluster operators, SIG working groups, and plugin authors.",
+    "joinUrl": "https://discuss.kubernetes.io",
+    "tags": [
+      "kubernetes",
+      "k8s",
+      "forum"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "go-microservices-distributed-architecture-hub-forum-27",
     "title": "Go Forum Bridge",
     "platform": "Forum",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -974,23 +992,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "go-microservices-distributed-architecture-hub-forum-28",
-    "title": "Kubernetes Discuss Forum",
-    "platform": "Forum",
-    "category": "Cloud Native Forum",
-    "memberCount": "130,000+ members",
-    "description": "Official community discussion board for Kubernetes cluster operators, SIG working groups, and plugin authors.",
-    "joinUrl": "https://discuss.kubernetes.io",
-    "tags": [
-      "kubernetes",
-      "k8s",
-      "forum"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "go-microservices-distributed-architecture-hub-forum-29",

@@ -4,10 +4,17 @@
     <title>Go Microservices &amp; Distributed Architecture Hub</title>
     <link>https://golang-microservices-distributed-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Thu, 31 Dec 2026 06:53:51 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:53:47 GMT</lastBuildDate>
     <atom:link href="https://golang-microservices-distributed-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                                                                                                            <item>
+      <title>📅 Today's Fresh Pick: Kubernetes Discuss Forum (Forum)</title>
+      <link>https://discuss.kubernetes.io</link>
+      <guid isPermaLink="false">https://golang-microservices-distributed-hub.netlify.app/#go-microservices-distributed-architecture-hub-forum-28-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 06:53:47 GMT</pubDate>
+      <description>Newly verified community added to Go Microservices &amp; Distributed Architecture Hub: Official community discussion board for Kubernetes cluster operators, SIG working groups, and plugin authors.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: Go Forum Bridge (Forum)</title>
       <link>https://forum.golangbridge.org</link>
       <guid isPermaLink="false">https://golang-microservices-distributed-hub.netlify.app/#go-microservices-distributed-architecture-hub-forum-27-2026-12-31</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://golang-microservices-distributed-hub.netlify.app/#go-microservices-distributed-architecture-hub-reddit-2-2026-11-19</guid>
       <pubDate>Thu, 19 Nov 2026 06:07:01 GMT</pubDate>
       <description>Newly verified community added to Go Microservices &amp; Distributed Architecture Hub: Architectural principles, domain-driven design (DDD), event sourcing, and high-throughput microservices.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: r/golang Gophers Community (Reddit)</title>
-      <link>https://www.reddit.com/r/golang/</link>
-      <guid isPermaLink="false">https://golang-microservices-distributed-hub.netlify.app/#go-microservices-distributed-architecture-hub-reddit-1-2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 07:24:55 GMT</pubDate>
-      <description>Newly verified community added to Go Microservices &amp; Distributed Architecture Hub: The central subreddit for Go engineers, discussing concurrency patterns, goroutines, channels, and stdlib packages.</description>
     </item>
   </channel>
 </rss>
